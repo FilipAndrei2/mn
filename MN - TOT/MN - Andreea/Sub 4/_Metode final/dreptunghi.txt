@@ -1,0 +1,9 @@
+if rem(np, 2) ~= 0
+    fprintf("Nu se poate aplica metoda dreptunghiului");
+else
+    sum = 0;
+    for i = ap : 2 : bp - 2
+        sum = sum + (t(i + 2) - t(i)) * y(i + 1);
+    end
+    fprintf("Integrala prin metoda dreptunghiului este %g", sum);
+end

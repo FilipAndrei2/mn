@@ -1,0 +1,6 @@
+sum = 0;
+for i = ap : bp - 1
+    sum = sum + (t(i + 1) - t(i)) * (y(i) + y(i + 1))/2;
+end
+
+fprintf('Integrala prin trapez este: %g\n', sum);

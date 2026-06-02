@@ -1,0 +1,11 @@
+if rem(np, 2) ~= 0
+    fprintf('Nu se poate aplica Simpson 1/3');
+else
+    sum = y(ap) + y(bp - 1);
+    for i = ap: 2: bp - 2
+        sum = sum + 4 * y(i) + 2 * y(i + 1);
+    end
+    sum = sum + 4 * y(bp - 1);
+    sum = sum * h / 3;
+    fprintf("Integrala este %g \n", sum);
+end

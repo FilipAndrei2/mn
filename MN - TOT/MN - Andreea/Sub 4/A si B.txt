@@ -1,0 +1,9 @@
+2*d^3 + 3*d + y(t) = u(t)
+A = [ 0 1 0; 0 0 1; -1/2 -3/2 0];
+
+Pt ultima coloana:
+Se ia coeficientul luy y(t) cu - si se face raport cu coeficientul celui mai mare. Apoi se ia coeficientul lui d cu - si se face raport cu coef celui mai mare.
+
+B = [0 0 1] -> 1 reprezinta coeficientul lui u(t);
+
+
